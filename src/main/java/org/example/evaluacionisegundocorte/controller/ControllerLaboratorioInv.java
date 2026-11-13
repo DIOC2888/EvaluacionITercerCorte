@@ -200,7 +200,7 @@ public class ControllerLaboratorioInv {
     }
 
     @FXML
-    private void clickLimpiar(){
+    private void clickLimpiar() {
         tblEquipos.getSelectionModel().clearSelection();
 
         idSeleccionado = null;

@@ -8,8 +8,8 @@ public class equipo
 {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name="id")
-    private static long id;
+    @Column(name = "id")
+    private long id;
 
     @Column(name = "codigo", nullable = false, length = 10)
     private String codigo;
@@ -20,7 +20,7 @@ public class equipo
     @Column(name="marca", nullable = false, length = 150)
     private String marca;
 
-    @Column(name ="estado", nullable = false, length = 10)
+    @Column(name = "estado", nullable = false, length = 30)
     private String estado;
 
     @Column(name = "cantidad", nullable = false)
@@ -44,7 +44,7 @@ public class equipo
 
     }
 
-    public static long getId() {
+    public long getId() {
         return id;
     }
 

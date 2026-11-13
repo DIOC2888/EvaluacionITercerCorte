@@ -15,7 +15,6 @@
 <?import javafx.scene.paint.Color?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="514.0" prefWidth="742.0" style="-fx-background-color: F0F8FF;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.evaluacionisegundocorte.controller.ControllerLaboratorioInv">
    <children>
       <GridPane layoutX="20.0" layoutY="14.0" prefHeight="186.0" prefWidth="296.0">
@@ -80,11 +79,10 @@
             <TableColumn fx:id="colNombre" prefWidth="142.40000915527344" text="Nombre" />
             <TableColumn fx:id="colMarca" prefWidth="124.7999267578125" text="Marca" />
             <TableColumn fx:id="colCantidad" prefWidth="82.4000244140625" text="Cantidad" />
-            <TableColumn fx:id="colTipoRquipo" prefWidth="109.60003662109375" text="T.equipo" />
-            <TableColumn prefWidth="126.4000244140625" text="Estado" />
+            <TableColumn fx:id="colTipo" prefWidth="109.60003662109375" text="T.equipo" />
+            <TableColumn fx:id="colEstado" prefWidth="126.4000244140625" text="Estado" />
         </columns>
       </TableView>
-      <Button fx:id="btnActualizar" layoutX="337.0" layoutY="474.0" mnemonicParsing="false" onAction="#clickActualizar" text="Actualizar" />
       <Button fx:id="btnGuardar" layoutX="108.0" layoutY="217.0" mnemonicParsing="false" onAction="#clickGuardar" text="Guardar" />
       <Button fx:id="btnModificar" layoutX="187.0" layoutY="217.0" mnemonicParsing="false" onAction="#clickModificar" text="Modificar" />
       <Button fx:id="btnLimpiar" layoutX="20.0" layoutY="217.0" mnemonicParsing="false" onAction="#clickLimpiar" text="Limpiar" />

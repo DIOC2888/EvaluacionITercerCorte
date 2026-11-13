@@ -12,8 +12,8 @@ import java.util.List;
 public class tipo_equipo {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name="id")
-    private long id;
+    @Column(name = "id")
+    private long id_tipo;
 
     @Column(name = "nombre", nullable = false, length = 150)
     private String nombre;
@@ -35,7 +35,7 @@ public class tipo_equipo {
     }
 
     public Long getId() {
-        return id;
+        return id_tipo;
     }
 
     public String getNombre() {
